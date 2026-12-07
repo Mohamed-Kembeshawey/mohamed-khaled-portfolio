@@ -48,12 +48,12 @@ export function ContactSection({ dict }: { dict: Dictionary }) {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-8">
         <SectionReveal delayMs={0}>
-          <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:text-xs sm:tracking-[0.28em]">
+          <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold ltr:tracking-[0.22em] text-[var(--signal)] ltr:uppercase sm:text-xs sm:ltr:tracking-[0.28em]">
             {dict.contact.eyebrow}
           </p>
         </SectionReveal>
         <SectionReveal delayMs={120}>
-          <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight sm:mt-4 sm:text-5xl">
+          <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-2xl font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
             {dict.contact.title}
           </h2>
         </SectionReveal>
@@ -68,7 +68,7 @@ export function ContactSection({ dict }: { dict: Dictionary }) {
                 rel={link.href.startsWith("http") ? "noreferrer" : undefined}
                 className="group rounded-2xl border border-[var(--line)] bg-[var(--bg-elevated)] p-4 transition hover:border-[var(--sand)] sm:p-6"
               >
-                <div className="text-[10px] tracking-[0.18em] text-[var(--muted)] uppercase sm:text-xs sm:tracking-[0.2em]">
+                <div className="text-[10px] ltr:tracking-[0.18em] text-[var(--muted)] ltr:uppercase sm:text-xs sm:ltr:tracking-[0.2em]">
                   {link.label}
                 </div>
                 <div

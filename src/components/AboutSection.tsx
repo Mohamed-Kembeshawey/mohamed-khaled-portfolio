@@ -10,12 +10,12 @@ export function AboutSection({ dict }: { dict: Dictionary }) {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:gap-12 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
           <SectionReveal delayMs={0}>
-            <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:text-xs sm:tracking-[0.28em]">
+            <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold ltr:tracking-[0.22em] text-[var(--signal)] ltr:uppercase sm:text-xs sm:ltr:tracking-[0.28em]">
               {dict.about.eyebrow}
             </p>
           </SectionReveal>
           <SectionReveal delayMs={120}>
-            <h2 className="mt-3 font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight sm:mt-4 sm:text-5xl">
+            <h2 className="mt-3 font-[family-name:var(--font-display)] text-2xl font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
               {dict.about.title}
             </h2>
           </SectionReveal>

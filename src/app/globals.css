@@ -47,6 +47,18 @@ html[lang="ar"] {
 
 html[lang="ar"] body {
   font-family: var(--font-cairo), system-ui, sans-serif;
+  letter-spacing: normal;
+}
+
+/* Letter-spacing breaks Arabic joined letters — force normal tracking */
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] p,
+html[lang="ar"] a,
+html[lang="ar"] span,
+html[lang="ar"] li {
+  letter-spacing: normal !important;
 }
 
 .unicode-isolate {

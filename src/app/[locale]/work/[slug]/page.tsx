@@ -50,10 +50,10 @@ export default async function WorkPage({
         >
           {locale === "ar" ? "→" : "←"} {dict.caseStudy.back}
         </Link>
-        <p className="mt-6 font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:mt-8 sm:text-xs sm:tracking-[0.28em]">
+        <p className="mt-6 font-[family-name:var(--font-display)] text-[10px] font-semibold ltr:tracking-[0.22em] text-[var(--signal)] ltr:uppercase sm:mt-8 sm:text-xs sm:ltr:tracking-[0.28em]">
           {dict.caseStudy.eyebrow}
         </p>
-        <h1 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight sm:mt-4 sm:text-6xl">
+        <h1 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-bold ltr:tracking-tight sm:mt-4 sm:text-6xl">
           {copy.title}
         </h1>
         <p className="mt-3 text-[var(--sand)]">{copy.subtitle}</p>

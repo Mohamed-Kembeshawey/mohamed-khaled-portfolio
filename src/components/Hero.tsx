@@ -49,10 +49,10 @@ export function Hero({
                 </div>
 
                 <div className="mt-5 text-center sm:mt-7">
-                  <p className="font-[family-name:var(--font-display)] text-lg font-semibold tracking-tight text-[var(--ink)] sm:text-xl">
+                  <p className="font-[family-name:var(--font-display)] text-lg font-semibold ltr:tracking-tight text-[var(--ink)] sm:text-xl">
                     {dict.hero.fullName}
                   </p>
-                  <p className="mt-1 text-[10px] tracking-[0.18em] text-[var(--sand)] uppercase sm:text-xs sm:tracking-[0.2em]">
+                  <p className="mt-1 text-[10px] ltr:tracking-[0.18em] text-[var(--sand)] ltr:uppercase sm:text-xs sm:ltr:tracking-[0.2em]">
                     {dict.hero.role}
                   </p>
                 </div>
@@ -62,13 +62,13 @@ export function Hero({
 
           <div className="order-2 w-full max-w-4xl text-center lg:order-1 lg:text-start">
             <SectionReveal delayMs={0}>
-              <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:text-xs sm:tracking-[0.28em]">
+              <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold ltr:tracking-[0.22em] text-[var(--signal)] ltr:uppercase sm:text-xs sm:ltr:tracking-[0.28em]">
                 {dict.hero.eyebrow}
               </p>
             </SectionReveal>
 
             <SectionReveal delayMs={120}>
-              <h1 className="mt-4 font-[family-name:var(--font-display)] text-4xl leading-[0.95] font-bold tracking-tight text-[var(--ink)] sm:mt-5 sm:text-7xl md:text-8xl">
+              <h1 className="mt-4 font-[family-name:var(--font-display)] text-4xl leading-[0.95] font-bold ltr:tracking-tight text-[var(--ink)] sm:mt-5 sm:text-7xl md:text-8xl">
                 {dict.hero.firstName}
                 <span className="block text-[var(--sand)]">
                   {dict.hero.lastName}
