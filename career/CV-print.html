@@ -2,224 +2,273 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Mohamed Khaled Farouk Hussein — CV</title>
+    <title>Mohamed Khaled Farouk Hussein - CV</title>
     <style>
       @page {
-        margin: 0.6in;
+        size: Letter;
+        margin: 0.55in;
+      }
+      * {
+        box-sizing: border-box;
       }
       body {
         font-family: Arial, Helvetica, sans-serif;
-        font-size: 11pt;
-        line-height: 1.35;
-        color: #111;
+        font-size: 10.5pt;
+        line-height: 1.32;
+        color: #111111;
         max-width: 8.5in;
         margin: 0 auto;
+        padding: 0;
       }
       h1 {
         font-size: 18pt;
-        margin: 0 0 4px;
+        font-weight: 700;
+        margin: 0 0 2px;
+        letter-spacing: 0;
+      }
+      .headline {
+        font-size: 11pt;
+        font-weight: 700;
+        margin: 0 0 6px;
+      }
+      .contact {
+        margin: 0 0 2px;
+        font-size: 10pt;
       }
       h2 {
-        font-size: 12pt;
-        margin: 16px 0 6px;
-        border-bottom: 1px solid #333;
-        padding-bottom: 2px;
+        font-size: 11pt;
+        font-weight: 700;
+        margin: 12px 0 5px;
+        padding: 0 0 2px;
+        border-bottom: 1px solid #222222;
         text-transform: uppercase;
-        letter-spacing: 0.03em;
+        letter-spacing: 0.04em;
       }
       h3 {
-        font-size: 11pt;
-        margin: 10px 0 2px;
+        font-size: 10.5pt;
+        font-weight: 700;
+        margin: 9px 0 1px;
       }
-      .meta,
-      .sub {
+      p {
         margin: 0 0 4px;
       }
+      .role-meta {
+        margin: 0 0 6px;
+        font-size: 10pt;
+      }
+      .project {
+        font-weight: 700;
+        margin: 7px 0 1px;
+      }
+      .project-meta {
+        margin: 0 0 2px;
+        font-size: 9.5pt;
+        color: #222222;
+      }
       ul {
-        margin: 4px 0 8px 18px;
+        margin: 2px 0 6px 18px;
         padding: 0;
       }
       li {
-        margin-bottom: 3px;
+        margin: 0 0 2px;
       }
-      .skills {
-        margin: 0;
+      .skills p {
+        margin: 0 0 2px;
+      }
+      strong {
+        font-weight: 700;
       }
     </style>
   </head>
   <body>
     <h1>Mohamed Khaled Farouk Hussein</h1>
-    <p class="meta">
-      Senior Mobile Engineer | Flutter | Android | iOS
+    <p class="headline">Senior Mobile Engineer, Flutter, Android, iOS</p>
+    <p class="contact">
+      Location: Riyadh, Saudi Arabia | Phone: +966 50 748 8396 | Email:
+      mohamed.k.hussein@gmail.com
     </p>
-    <p class="meta">
-      Riyadh, Saudi Arabia | +966 50 748 8396 | mohamed.k.hussein@gmail.com
-    </p>
-    <p class="meta">
+    <p class="contact">
       LinkedIn: linkedin.com/in/mohamed-kembeshawey | GitHub:
       github.com/Mohamed-Kembeshawey
     </p>
-    <p class="meta">
-      Portfolio: https://mohamed-khaled-flutter.vercel.app
+    <p class="contact">
+      Portfolio: https://mohamed-khaled-flutter.vercel.app | Open to: Riyadh,
+      GCC, Europe, and remote roles
     </p>
-    <p class="meta">Open to: Riyadh, GCC, Europe, and remote roles</p>
 
     <h2>Professional Summary</h2>
     <p>
-      Senior Mobile Engineer with 6+ years of experience building and shipping
-      production Flutter applications for government, enterprise, and consumer
-      products. Strong focus on Clean Architecture, BLoC state management,
-      offline-first mobile design, real-time data synchronization, Geographic
-      Information Systems (GIS) and mapping, REST and GraphQL APIs, Firebase,
-      and native Android and iOS integration. Owns full development lifecycle
-      including architecture, implementation, Continuous Integration and
-      Continuous Delivery (CI/CD), App Store and Google Play releases,
-      performance optimization, and production support.
+      Senior Mobile Engineer with 6+ years building and shipping production
+      Flutter apps for government, enterprise, and consumer products. Expertise
+      in Clean Architecture, BLoC, offline-first design, GIS and mapping
+      (ArcGIS, Google Maps), REST and GraphQL APIs, Firebase, and full release
+      ownership across CI/CD, App Store, and Google Play.
     </p>
 
     <h2>Technical Skills</h2>
-    <p class="skills">
-      <strong>Mobile:</strong> Flutter, Dart, Android, iOS release management,
-      native Android and iOS integration
-    </p>
-    <p class="skills">
-      <strong>Architecture:</strong> Clean Architecture, MVVM, MVC, BLoC, Cubit,
-      Provider, Riverpod
-    </p>
-    <p class="skills">
-      <strong>APIs / Real-Time:</strong> REST APIs, GraphQL, Socket.IO
-    </p>
-    <p class="skills">
-      <strong>Firebase:</strong> Authentication, Cloud Firestore, FCM, Analytics,
-      Crashlytics
-    </p>
-    <p class="skills">
-      <strong>Maps / GIS:</strong> Google Maps, ArcGIS Maps SDK for Flutter,
-      custom map layers, road snapping, GeoJSON
-    </p>
-    <p class="skills">
-      <strong>DevOps:</strong> Git, Azure DevOps, CI/CD, Google Play Console, App
-      Store Connect
-    </p>
-    <p class="skills">
-      <strong>Other:</strong> Offline-first design, English/Arabic localization,
-      RTL, Agile/Scrum | <strong>Languages:</strong> Arabic (Native), English
-      (Professional)
-    </p>
+    <div class="skills">
+      <p>
+        <strong>Mobile:</strong> Flutter, Dart, Android, iOS, native Android and
+        iOS integration, release management
+      </p>
+      <p>
+        <strong>Architecture:</strong> Clean Architecture, MVVM, MVC, BLoC,
+        Cubit, Provider, Riverpod
+      </p>
+      <p>
+        <strong>APIs and Real-Time:</strong> REST APIs, GraphQL, Socket.IO
+      </p>
+      <p>
+        <strong>Firebase:</strong> Authentication, Cloud Firestore, Firebase
+        Cloud Messaging (FCM), Analytics, Crashlytics
+      </p>
+      <p>
+        <strong>Maps and GIS:</strong> Google Maps, ArcGIS Maps SDK for Flutter,
+        custom map layers, road snapping, GeoJSON
+      </p>
+      <p>
+        <strong>DevOps:</strong> Git, Azure DevOps, CI/CD, Google Play Console,
+        App Store Connect
+      </p>
+      <p>
+        <strong>Other:</strong> Offline-first design, Hive, English and Arabic
+        localization, RTL, Agile, Scrum
+      </p>
+      <p>
+        <strong>Languages:</strong> Arabic (Native), English (Professional)
+      </p>
+    </div>
 
     <h2>Professional Experience</h2>
 
-    <h3>Senior Flutter Mobile Developer — Tec Solution Group, Riyadh</h3>
-    <p class="sub">2022 – Present</p>
+    <h3>Senior Flutter Mobile Developer</h3>
+    <p class="role-meta">Tec Solution Group, Riyadh, Saudi Arabia | 2022 to Present</p>
 
-    <p>
-      <strong
-        >Wenak — Digital Addressing Platform</strong
-      >
-      · Live on App Store and Google Play · wenak.app
+    <p class="project">Wenak (formerly MAKANI) - Digital Addressing Platform</p>
+    <p class="project-meta">
+      Live on App Store and Google Play | https://wenak.app
     </p>
     <ul>
       <li>
-        Developed core mobile features for a multi-application digital
-        addressing ecosystem: address registration, guest sharing, and
-        approval-based delivery driver access.
+        Built core mobile features for a multi-app digital addressing
+        ecosystem: address registration, guest sharing, and approval-based
+        delivery driver access.
       </li>
       <li>
-        Built custom Esri ArcGIS point, polyline, and polygon layers for
+        Developed custom Esri ArcGIS point, polyline, and polygon layers for
         addresses, coverage zones, and delivery areas.
       </li>
       <li>
         Implemented road snapping, road drawing, and road tracking for
         real-time route visualization and field data capture.
       </li>
-    </ul>
-
-    <p>
-      <strong
-        >COP16 Conference App — National Center for Vegetation
-        Development</strong
-      >
-    </p>
-    <ul>
       <li>
-        Architected Flutter + BLoC conference app for sessions, registration,
-        and Firebase Cloud Messaging push notifications.
-      </li>
-      <li>
-        Integrated REST APIs with ABP .NET backend and Firebase Authentication
-        with role-based access.
-      </li>
-      <li>
-        Improved launch performance and configured Azure DevOps CI/CD for iOS
-        and Android.
+        Supported production releases on the Apple App Store and Google Play
+        Store.
       </li>
     </ul>
 
-    <p>
-      <strong>Tashjeer App — Government Vegetation Initiative Platform</strong>
+    <p class="project">
+      COP16 Conference App - National Center for Vegetation Development
     </p>
     <ul>
       <li>
-        Built offline-first government mobile app with Hive and ArcGIS custom
-        polygon/point layers for multi-region vegetation programs.
+        Architected a Flutter and BLoC conference app for session browsing,
+        event registration, and FCM push notifications.
       </li>
       <li>
-        Integrated Firebase Analytics and Crashlytics; applied Clean
-        Architecture and MVVM.
+        Integrated REST APIs with an ABP .NET backend and Firebase
+        Authentication with role-based access.
       </li>
-    </ul>
-
-    <p>
-      <strong>MMS System — Enterprise Field Operations Platform</strong>
-    </p>
-    <ul>
       <li>
-        Developed field operations app with Esri map layers, Firestore
-        real-time sync with conflict resolution, GraphQL APIs, and report
-        export.
+        Improved launch performance and configured Azure DevOps CI/CD pipelines
+        for iOS and Android builds.
       </li>
     </ul>
 
-    <p>
-      <strong>Street View App — Custom Panoramic Navigation</strong>
-    </p>
+    <p class="project">Tashjeer App - Government Vegetation Initiative Platform</p>
     <ul>
       <li>
-        Engineered custom Flutter panorama navigation engine without a
-        third-party SDK; delivered in 8 weeks.
+        Built an offline-first government Flutter app with Hive for vegetation
+        programs across multiple Saudi regions.
+      </li>
+      <li>
+        Integrated ArcGIS Maps SDK with custom polygon and point layers for
+        vegetation zones and planting sites.
+      </li>
+      <li>
+        Added Firebase Analytics and Crashlytics; applied Clean Architecture
+        and MVVM for a modular codebase.
       </li>
     </ul>
 
-    <p>
-      <strong>Flight Checklist — Flutter Field Reporting App</strong>
-    </p>
+    <p class="project">MMS System - Enterprise Field Operations Platform</p>
     <ul>
       <li>
-        Built offline-first mission reporting with photos, GPS, GeoJSON
-        overlays, admin tooling, and bilingual English/Arabic RTL UI.
+        Developed a field operations mobile app for asset tracking and
+        reporting across multiple operational sites.
+      </li>
+      <li>
+        Designed Cloud Firestore real-time sync with conflict-resolution
+        strategies for concurrent multi-user updates.
+      </li>
+      <li>
+        Built report generation with export support and GraphQL APIs; delivered
+        Esri map layers for field visualization.
       </li>
     </ul>
 
-    <h3>Flutter Mobile Developer — BMG, Egypt</h3>
-    <p class="sub">2020 – 2022</p>
-    <p>
-      <strong>Engz — Car Care Services App</strong> · engzserviceseg.com
-    </p>
+    <p class="project">Street View App - Custom Panoramic Navigation</p>
     <ul>
       <li>
-        Implemented roadside assistance flow end-to-end with Google Maps,
-        Socket.IO, and FCM real-time trip updates.
+        Engineered a custom Flutter panorama navigation engine without a
+        third-party SDK using equirectangular images and JSON scene graphs.
+      </li>
+      <li>
+        Implemented 360-degree touch gestures and dynamic scene loading;
+        delivered the solution in 8 weeks.
+      </li>
+    </ul>
+
+    <p class="project">Flight Checklist - Flutter Field Reporting Application</p>
+    <ul>
+      <li>
+        Built a cross-platform offline-first mission reporting app with photos,
+        GPS, and GeoJSON map overlays using Hive.
+      </li>
+      <li>
+        Delivered admin tooling for users, sites, and reporting dashboards with
+        PDF, Excel, and CSV export.
+      </li>
+      <li>
+        Supported bilingual English and Arabic UI with RTL layout.
+      </li>
+    </ul>
+
+    <h3>Flutter Mobile Developer</h3>
+    <p class="role-meta">BMG, Egypt | 2020 to 2022</p>
+
+    <p class="project">Engz - Car Care Services Application</p>
+    <p class="project-meta">Website: https://engzserviceseg.com</p>
+    <ul>
+      <li>
+        Implemented roadside assistance end to end: booking UI, GPS pickup,
+        Google Maps, trip creation, and real-time status via Socket.IO and FCM.
       </li>
       <li>
         Built car rental and car wash modules with filters, GeoJSON coverage,
-        scheduling, payments, OTP auth, and release ownership for Android/iOS.
+        scheduling, payments, and OTP authentication.
+      </li>
+      <li>
+        Owned Android and iOS release configuration and bilingual English and
+        Arabic localization with Clean Architecture and BLoC.
       </li>
     </ul>
 
     <h2>Education</h2>
     <p>
-      Bachelor of Computer Science — Faculty of Computers and Artificial
-      Intelligence, Cairo University, 2020
+      <strong>Bachelor of Computer Science</strong> - Faculty of Computers and
+      Artificial Intelligence, Cairo University | Graduation: 2020
     </p>
   </body>
 </html>
