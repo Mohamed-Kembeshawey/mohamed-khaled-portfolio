@@ -118,7 +118,8 @@ export default async function WorkPage({
                 rel="noreferrer"
                 className="rounded-full border border-[var(--sand)] px-5 py-2 text-sm text-[var(--sand)] transition hover:bg-[var(--sand)] hover:text-[var(--bg)]"
               >
-                {copy.linkLabels[link.href] ?? link.label}
+                {(copy.linkLabels as Record<string, string>)[link.href] ??
+                  link.label}
               </a>
             ))}
           </section>
