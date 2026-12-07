@@ -48,6 +48,7 @@ html[lang="ar"] {
 html[lang="ar"] body {
   font-family: var(--font-cairo), system-ui, sans-serif;
   letter-spacing: normal;
+  line-height: 1.75;
 }
 
 /* Letter-spacing breaks Arabic joined letters — force normal tracking */
@@ -59,6 +60,18 @@ html[lang="ar"] a,
 html[lang="ar"] span,
 html[lang="ar"] li {
   letter-spacing: normal !important;
+}
+
+/* Arabic needs more vertical room than Latin display type */
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3 {
+  line-height: 1.45 !important;
+}
+
+html[lang="ar"] p,
+html[lang="ar"] li {
+  line-height: 1.85 !important;
 }
 
 .unicode-isolate {
