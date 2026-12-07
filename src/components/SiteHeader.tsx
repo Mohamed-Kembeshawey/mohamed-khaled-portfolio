@@ -30,10 +30,15 @@ export function SiteHeader({
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:h-16 sm:px-8">
         <Link
           href={`/${locale}`}
-          className="font-[family-name:var(--font-display)] text-xs font-semibold tracking-[0.14em] text-[var(--ink)] uppercase sm:text-sm sm:tracking-[0.18em]"
+          className={`font-[family-name:var(--font-display)] text-xs font-semibold text-[var(--ink)] sm:text-sm ${
+            locale === "ar"
+              ? "tracking-normal"
+              : "tracking-[0.14em] uppercase sm:tracking-[0.18em]"
+          }`}
           onClick={() => setOpen(false)}
         >
-          Mohamed<span className="text-[var(--sand)]"> Khaled</span>
+          {dict.hero.firstName}
+          <span className="text-[var(--sand)]"> {dict.hero.lastName}</span>
         </Link>
 
         <nav className="hidden items-center gap-5 text-sm text-[var(--muted)] md:flex lg:gap-6">

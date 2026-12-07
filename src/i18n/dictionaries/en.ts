@@ -16,10 +16,13 @@ export const en = {
     langAr: "AR",
   },
   hero: {
+    firstName: "Mohamed",
+    lastName: "Khaled",
+    fullName: "Mohamed Khaled",
     eyebrow: "Senior Mobile Engineer",
     role: "Mobile App Developer",
     blurb:
-      "I build Flutter apps for government and enterprise teams—GIS maps, offline-first field systems, and production releases on iOS and Android.",
+      "I build Flutter apps for public-sector and enterprise teams—GIS maps, offline-first field systems, and production releases on iOS and Android.",
     viewWork: "View selected work",
     contact: "Contact",
     downloadCv: "Download CV",
@@ -33,7 +36,7 @@ export const en = {
   about: {
     eyebrow: "About",
     title: "6+ years shipping mobile products used in real field conditions.",
-    p1: "Based in Riyadh. I help government, enterprise, and consumer teams ship Flutter apps—especially when the hard parts are maps, offline work, real-time updates, and clean App Store and Google Play releases.",
+    p1: "Based in Riyadh. I help public-sector, enterprise, and consumer teams ship Flutter apps—especially when the hard parts are maps, offline work, real-time updates, and clean App Store and Google Play releases.",
     p2: "I am currently deepening advanced Flutter practice and expanding into native Android with Kotlin and Jetpack Compose.",
     focusTitle: "Focus areas",
     focus: [
@@ -93,7 +96,7 @@ export const en = {
     },
     "tashjeer-mms": {
       title: "Tashjeer & MMS",
-      subtitle: "Government vegetation programs and enterprise field operations",
+      subtitle: "National vegetation programs and enterprise field operations",
       period: "Tec Solution Group · 2022 – Present",
       summary:
         "Field-ready Flutter systems for vegetation initiatives and multi-site operations—offline storage, GIS layers, analytics, and conflict-aware real-time sync.",
@@ -106,7 +109,7 @@ export const en = {
         "Added GraphQL fetching, report export, Crashlytics, and Analytics for production monitoring.",
       ],
       outcome:
-        "Modular Clean Architecture and MVVM codebases suited to government and enterprise field use.",
+        "Modular Clean Architecture and MVVM codebases suited to public-sector and enterprise field use.",
       linkLabels: {
         "https://apps.apple.com/us/app/tashjeer/id6751226648":
           "App Store (Tashjeer)",

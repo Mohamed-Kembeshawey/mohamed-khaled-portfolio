@@ -45,7 +45,7 @@ export const projects: Project[] = [
   {
     slug: "tashjeer-mms",
     title: "Tashjeer & MMS",
-    subtitle: "Government vegetation programs and enterprise field operations",
+    subtitle: "National vegetation programs and enterprise field operations",
     period: "Tec Solution Group · 2022 – Present",
     tags: ["Offline-first", "ArcGIS", "Firestore", "Clean Architecture"],
     summary:
@@ -59,7 +59,7 @@ export const projects: Project[] = [
       "Added GraphQL fetching, report export, Crashlytics, and Analytics for production monitoring.",
     ],
     outcome:
-      "Modular Clean Architecture and MVVM codebases suited to government and enterprise field use.",
+      "Modular Clean Architecture and MVVM codebases suited to public-sector and enterprise field use.",
     links: [
       {
         label: "App Store (Tashjeer)",
