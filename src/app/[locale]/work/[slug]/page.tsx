@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getProject, projects } from "@/data/projects";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { isLocale, locales } from "@/i18n/config";
+import { getProjectCopy } from "@/i18n/dictionaries/en";
 
 export function generateStaticParams() {
   return locales.flatMap((locale) =>
@@ -19,7 +20,7 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
   const project = getProject(slug);
-  const copy = dict.projects[slug];
+  const copy = getProjectCopy(dict, slug);
   if (!project) return {};
   return {
     title: copy?.title ?? project.title,
@@ -37,7 +38,7 @@ export default async function WorkPage({
   const locale = raw;
   const dict = await getDictionary(locale);
   const project = getProject(slug);
-  const copy = dict.projects[slug];
+  const copy = getProjectCopy(dict, slug);
   if (!project || !copy) notFound();
 
   return (

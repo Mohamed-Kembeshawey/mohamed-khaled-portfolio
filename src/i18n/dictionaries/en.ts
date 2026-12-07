@@ -163,3 +163,11 @@ export const en = {
 };
 
 export type Dictionary = typeof en;
+export type ProjectSlug = keyof Dictionary["projects"];
+
+export function getProjectCopy(dict: Dictionary, slug: string) {
+  if (slug in dict.projects) {
+    return dict.projects[slug as ProjectSlug];
+  }
+  return undefined;
+}

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { projects } from "@/data/projects";
 import { SectionReveal } from "@/components/SectionReveal";
-import type { Dictionary } from "@/i18n/dictionaries/en";
+import { getProjectCopy, type Dictionary } from "@/i18n/dictionaries/en";
 import type { Locale } from "@/i18n/config";
 
 export function WorkSection({
@@ -28,7 +28,7 @@ export function WorkSection({
 
         <ul className="mt-8 divide-y divide-[var(--line)] border-y border-[var(--line)] sm:mt-14">
           {projects.map((project, index) => {
-            const copy = dict.projects[project.slug];
+            const copy = getProjectCopy(dict, project.slug);
             return (
               <li key={project.slug}>
                 <SectionReveal delayMs={index * 90}>
