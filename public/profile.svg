@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#d4b896" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#141c24" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="420" height="520" rx="36" fill="url(#g)"/>
+  <circle cx="210" cy="210" r="78" fill="rgba(232,238,244,0.12)"/>
+  <path d="M110 480c18-92 75-142 100-155 25 13 82 63 100 155H110z" fill="rgba(232,238,244,0.10)"/>
+  <text x="210" y="285" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#e8eef4" opacity="0.85">
+    Your Photo
+  </text>
+  <text x="210" y="312" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e8eef4" opacity="0.6">
+    replace /public/profile.svg
+  </text>
+</svg>
+

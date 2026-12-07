@@ -1,0 +1,86 @@
+Mohamed Khaled Farouk Hussein
+Senior Mobile Engineer | Flutter | Android | iOS
+
+Riyadh, Saudi Arabia
+Phone: +966 50 748 8396
+Email: mohamed.k.hussein@gmail.com
+LinkedIn: linkedin.com/in/mohamed-kembeshawey
+GitHub: github.com/Mohamed-Kembeshawey
+Portfolio: https://mohamed-khaled-flutter.vercel.app
+Open to: Riyadh, GCC, Europe, and remote roles
+
+PROFESSIONAL SUMMARY
+Senior Mobile Engineer with 6+ years of experience building and shipping production Flutter applications for government, enterprise, and consumer products. Strong focus on Clean Architecture, BLoC state management, offline-first mobile design, real-time data synchronization, Geographic Information Systems (GIS) and mapping, REST and GraphQL APIs, Firebase, and native Android and iOS integration. Owns full development lifecycle including architecture, implementation, Continuous Integration and Continuous Delivery (CI/CD), App Store and Google Play releases, performance optimization, and production support.
+
+TECHNICAL SKILLS
+Mobile: Flutter, Dart, Android, iOS release management, native Android and iOS integration
+Architecture and State Management: Clean Architecture, Model-View-ViewModel (MVVM), Model-View-Controller (MVC), BLoC, Cubit, Provider, Riverpod
+APIs and Real-Time: REST APIs, GraphQL, Socket.IO
+Firebase and Cloud: Firebase Authentication, Cloud Firestore, Firebase Cloud Messaging (FCM), Firebase Analytics, Firebase Crashlytics
+Maps and GIS: Google Maps, ArcGIS Maps SDK for Flutter, custom map layers, road snapping, road tracking, GeoJSON
+Quality and Performance: secure coding, vulnerability remediation, root cause analysis, code reviews, performance optimization, Test-Driven Development (TDD)
+DevOps and Publishing: Git, Azure DevOps, CI/CD pipelines, Google Play Console, App Store Connect, release management
+Other: offline-first design, English and Arabic localization, right-to-left (RTL) support, Agile, Scrum
+Languages: Arabic (Native), English (Professional)
+
+PROFESSIONAL EXPERIENCE
+
+Senior Flutter Mobile Developer
+Tec Solution Group — Riyadh, Saudi Arabia
+2022 – Present
+
+Wenak (formerly MAKANI) — Digital Addressing Platform
+Live on App Store and Google Play. Website: https://wenak.app
+- Developed core mobile features for Wenak, a multi-application digital addressing ecosystem supporting address registration, guest address sharing, and approval-based delivery driver access.
+- Built custom Esri ArcGIS map layers including point, polyline, and polygon layers to visualize addresses, coverage zones, and delivery areas.
+- Implemented road snapping to align user-submitted location pins to the road network, plus road drawing and road tracking for real-time route visualization and field data capture.
+- Contributed to production releases available on the Apple App Store and Google Play Store.
+
+COP16 Conference App — National Center for Vegetation Development, Kingdom of Saudi Arabia
+- Architected and developed a Flutter conference application using BLoC for session browsing, event registration, and real-time push notifications with Firebase Cloud Messaging.
+- Integrated REST APIs with an ABP .NET backend and implemented role-based authentication with Firebase Authentication.
+- Improved app launch performance using lazy loading, code splitting, and optimized state management.
+- Configured Azure DevOps CI/CD pipelines for iOS and Android release builds.
+
+Tashjeer App — Government Vegetation Initiative Platform
+- Built a government mobile application for vegetation program management, event coordination, citizen engagement, and initiative tracking across multiple regions in Saudi Arabia.
+- Implemented offline-first architecture with Hive local database and integrated ArcGIS Maps SDK for Flutter with custom polygon and point layers for vegetation zones and planting sites.
+- Integrated Firebase Analytics and Crashlytics for production monitoring.
+- Applied Clean Architecture and MVVM for a modular and testable codebase.
+
+MMS System — Enterprise Field Operations Platform
+- Developed a mobile enterprise application for field operations, asset tracking, and reporting used across multiple operational sites.
+- Designed real-time data synchronization with Cloud Firestore, including conflict-resolution strategies for concurrent multi-user field updates.
+- Built dynamic report generation with export functionality and integrated GraphQL APIs for efficient data fetching.
+- Delivered custom Esri point, polyline, and polygon map layers for field visualization.
+
+Street View App — Custom Panoramic Navigation Application
+- Engineered a custom Flutter panorama navigation engine without a third-party SDK using equirectangular images and JSON-based scene-graph navigation.
+- Implemented 360-degree touch gestures and dynamic scene loading.
+- Delivered the solution in 8 weeks.
+
+Flight Checklist — Flutter Field Reporting Application
+- Built a cross-platform Flutter application for field operators and admins to manage flight missions.
+- Implemented offline-first site-grid reports with photos, GPS, and GeoJSON map overlays using Hive.
+- Delivered admin tooling for user management, site catalogs, and reporting dashboards with PDF, Excel, and CSV export.
+- Supported bilingual English and Arabic user interface with RTL layout.
+
+Flutter Mobile Developer
+BMG — Egypt
+2020 – 2022
+
+Engz — Car Care Services Application
+Website: https://engzserviceseg.com/
+- Implemented the roadside assistance and winch flow end-to-end including booking UI, GPS-based pickup selection, Google Maps integration, trip creation, and real-time trip status updates via Socket.IO and Firebase Cloud Messaging.
+- Built the car rental module including brand, body shape, and price filters, insurance selection, stock and availability checks, and provider verification with backend API integration.
+- Developed car wash booking features including GeoJSON coverage areas, service area validation, time-slot scheduling, and package selection.
+- Owned Android and iOS release configuration, digital wallet and payment flows, in-app support chat, OTP authentication, and subscription activation screens.
+- Delivered bilingual English and Arabic localization with Flutter Clean Architecture, BLoC, Freezed, dependency injection, Dio, Socket.IO, Google Maps, Geolocator, Firebase Messaging, and secure storage.
+
+EDUCATION
+Bachelor of Computer Science
+Faculty of Computers and Artificial Intelligence, Cairo University
+2020
+
+KEYWORDS FOR APPLICANT TRACKING SYSTEMS
+Flutter, Dart, Android, iOS, Mobile Engineer, Senior Mobile Developer, Clean Architecture, BLoC, Cubit, Riverpod, Provider, MVVM, Firebase, Firestore, FCM, REST API, GraphQL, Socket.IO, Google Maps, ArcGIS, GIS, GeoJSON, offline-first, Hive, CI/CD, Azure DevOps, App Store, Google Play, Agile, Scrum, RTL, Arabic localization

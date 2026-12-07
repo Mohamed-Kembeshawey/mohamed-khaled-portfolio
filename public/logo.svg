@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mkRing" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="0.5" stop-color="#D4B896"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#121A22"/>
+  <circle cx="32" cy="32" r="28.5" stroke="url(#mkRing)" stroke-width="2"/>
+
+  <!-- M -->
+  <path d="M16 45V21.5L24.2 37.8h.55L32.8 21.5V33.2" stroke="#E8EEF4" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- K vertical -->
+  <path d="M34.2 21.5V45" stroke="#D4B896" stroke-width="2.7" stroke-linecap="round"/>
+  <!-- K arms -->
+  <path d="M34.2 33.4L48.5 21.5" stroke="#D4B896" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34.2 33.4L48.5 45" stroke="#D4B896" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- M right stem continuing through interlock -->
+  <path d="M32.8 33.2V45" stroke="#E8EEF4" stroke-width="2.7" stroke-linecap="round"/>
+  <!-- Interlock accent -->
+  <circle cx="34.2" cy="33.4" r="2.1" fill="#5EEAD4"/>
+</svg>
