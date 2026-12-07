@@ -49,6 +49,10 @@ html[lang="ar"] body {
   font-family: var(--font-cairo), system-ui, sans-serif;
 }
 
+.unicode-isolate {
+  unicode-bidi: isolate;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

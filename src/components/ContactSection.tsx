@@ -2,26 +2,36 @@ import { SectionReveal } from "@/components/SectionReveal";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
 export function ContactSection({ dict }: { dict: Dictionary }) {
-  const links = [
+  const links: {
+    label: string;
+    value: string;
+    href: string;
+    download?: boolean;
+    ltr?: boolean;
+  }[] = [
     {
       label: dict.contact.email,
       value: "mohamed.k.hussein@gmail.com",
       href: "mailto:mohamed.k.hussein@gmail.com",
+      ltr: true,
     },
     {
       label: dict.contact.linkedin,
       value: "linkedin.com/in/mohamed-kembeshawey",
       href: "https://linkedin.com/in/mohamed-kembeshawey",
+      ltr: true,
     },
     {
       label: dict.contact.github,
       value: "github.com/Mohamed-Kembeshawey",
       href: "https://github.com/Mohamed-Kembeshawey",
+      ltr: true,
     },
     {
       label: dict.contact.phone,
       value: "+966 50 748 8396",
       href: "tel:+966507488396",
+      ltr: true,
     },
     {
       label: dict.contact.cv,
@@ -61,7 +71,12 @@ export function ContactSection({ dict }: { dict: Dictionary }) {
                 <div className="text-[10px] tracking-[0.18em] text-[var(--muted)] uppercase sm:text-xs sm:tracking-[0.2em]">
                   {link.label}
                 </div>
-                <div className="mt-2 break-all text-base text-[var(--ink)] transition group-hover:text-[var(--sand)] sm:mt-3 sm:text-lg">
+                <div
+                  dir={link.ltr ? "ltr" : undefined}
+                  className={`mt-2 break-all text-base text-[var(--ink)] transition group-hover:text-[var(--sand)] sm:mt-3 sm:text-lg ${
+                    link.ltr ? "text-start unicode-isolate" : ""
+                  }`}
+                >
                   {link.value}
                 </div>
               </a>
