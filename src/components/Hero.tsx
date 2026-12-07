@@ -1,14 +1,21 @@
 import Image from "next/image";
 import { SectionReveal } from "@/components/SectionReveal";
+import type { Dictionary } from "@/i18n/dictionaries/en";
+import type { Locale } from "@/i18n/config";
 
-export function Hero() {
+export function Hero({
+  locale,
+  dict,
+}: {
+  locale: Locale;
+  dict: Dictionary;
+}) {
   return (
     <section className="relative min-h-[100svh] overflow-x-clip pt-14 sm:pt-16">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-56 bg-[radial-gradient(ellipse_at_top,rgba(94,234,212,0.12),transparent_65%)] sm:h-72" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[var(--bg)] to-transparent sm:h-40" />
       <div className="mx-auto flex min-h-[calc(100svh-3.5rem)] max-w-6xl flex-col px-4 pb-12 pt-10 sm:min-h-[calc(100svh-4rem)] sm:px-8 sm:pb-24 sm:pt-20">
         <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-start lg:justify-between lg:gap-14">
-          {/* Photo first on mobile for stronger first impression */}
           <div className="order-1 w-full max-w-[280px] lg:order-2 lg:mt-1 lg:max-w-[340px] lg:shrink-0">
             <SectionReveal delayMs={80}>
               <div className="portrait-frame float-photo relative mx-auto flex w-[220px] flex-col items-center sm:w-[260px] lg:w-[280px]">
@@ -30,7 +37,7 @@ export function Hero() {
                   <div className="relative h-[170px] w-[170px] overflow-hidden rounded-full border-2 border-[color-mix(in_oklab,var(--sand)_65%,transparent)] bg-[radial-gradient(circle_at_50%_30%,#e4d5c2_0%,#c9b59a_55%,#a89278_100%)] shadow-[0_30px_70px_rgba(0,0,0,0.45)] sm:h-[200px] sm:w-[200px] lg:h-[220px] lg:w-[220px]">
                     <Image
                       src="/profile-v3.png"
-                      alt="Mohamed Khaled"
+                      alt={dict.hero.photoAlt}
                       width={220}
                       height={220}
                       sizes="(max-width: 640px) 170px, (max-width: 1024px) 200px, 220px"
@@ -46,17 +53,17 @@ export function Hero() {
                     Mohamed Khaled
                   </p>
                   <p className="mt-1 text-[10px] tracking-[0.18em] text-[var(--sand)] uppercase sm:text-xs sm:tracking-[0.2em]">
-                    Mobile App Developer
+                    {dict.hero.role}
                   </p>
                 </div>
               </div>
             </SectionReveal>
           </div>
 
-          <div className="order-2 w-full max-w-4xl text-center lg:order-1 lg:text-left">
+          <div className="order-2 w-full max-w-4xl text-center lg:order-1 lg:text-start">
             <SectionReveal delayMs={0}>
               <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:text-xs sm:tracking-[0.28em]">
-                Senior Mobile Engineer
+                {dict.hero.eyebrow}
               </p>
             </SectionReveal>
 
@@ -69,32 +76,30 @@ export function Hero() {
 
             <SectionReveal delayMs={240}>
               <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-[var(--muted)] sm:mt-8 sm:text-base sm:text-lg lg:mx-0">
-                Flutter specialist for government and enterprise products—GIS
-                maps, offline-first field systems, and production releases on
-                iOS and Android.
+                {dict.hero.blurb}
               </p>
             </SectionReveal>
 
             <SectionReveal delayMs={360}>
               <div className="mt-8 flex flex-col items-stretch gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-4 lg:justify-start">
                 <a
-                  href="#work"
+                  href={`/${locale}/#work`}
                   className="rounded-full bg-[var(--sand)] px-6 py-3 text-center text-sm font-semibold text-[var(--bg)] transition hover:bg-[var(--sand-deep)]"
                 >
-                  View selected work
+                  {dict.hero.viewWork}
                 </a>
                 <a
-                  href="#contact"
+                  href={`/${locale}/#contact`}
                   className="rounded-full border border-[var(--line)] px-6 py-3 text-center text-sm font-semibold text-[var(--ink)] transition hover:border-[var(--signal)] hover:text-[var(--signal)]"
                 >
-                  Contact
+                  {dict.hero.contact}
                 </a>
                 <a
                   href="/Mohamed-Khaled-CV.pdf"
                   download
                   className="rounded-full border border-[var(--line)] px-6 py-3 text-center text-sm font-semibold text-[var(--ink)] transition hover:border-[var(--sand)] hover:text-[var(--sand)]"
                 >
-                  Download CV
+                  {dict.hero.downloadCv}
                 </a>
               </div>
             </SectionReveal>

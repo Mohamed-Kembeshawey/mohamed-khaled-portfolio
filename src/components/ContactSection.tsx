@@ -1,52 +1,50 @@
 import { SectionReveal } from "@/components/SectionReveal";
+import type { Dictionary } from "@/i18n/dictionaries/en";
 
-const links: {
-  label: string;
-  value: string;
-  href: string;
-  download?: boolean;
-}[] = [
-  {
-    label: "Email",
-    value: "mohamed.k.hussein@gmail.com",
-    href: "mailto:mohamed.k.hussein@gmail.com",
-  },
-  {
-    label: "LinkedIn",
-    value: "linkedin.com/in/mohamed-kembeshawey",
-    href: "https://linkedin.com/in/mohamed-kembeshawey",
-  },
-  {
-    label: "GitHub",
-    value: "github.com/Mohamed-Kembeshawey",
-    href: "https://github.com/Mohamed-Kembeshawey",
-  },
-  {
-    label: "Phone",
-    value: "+966 50 748 8396",
-    href: "tel:+966507488396",
-  },
-  {
-    label: "CV",
-    value: "Download PDF",
-    href: "/Mohamed-Khaled-CV.pdf",
-    download: true,
-  },
-];
+export function ContactSection({ dict }: { dict: Dictionary }) {
+  const links = [
+    {
+      label: dict.contact.email,
+      value: "mohamed.k.hussein@gmail.com",
+      href: "mailto:mohamed.k.hussein@gmail.com",
+    },
+    {
+      label: dict.contact.linkedin,
+      value: "linkedin.com/in/mohamed-kembeshawey",
+      href: "https://linkedin.com/in/mohamed-kembeshawey",
+    },
+    {
+      label: dict.contact.github,
+      value: "github.com/Mohamed-Kembeshawey",
+      href: "https://github.com/Mohamed-Kembeshawey",
+    },
+    {
+      label: dict.contact.phone,
+      value: "+966 50 748 8396",
+      href: "tel:+966507488396",
+    },
+    {
+      label: dict.contact.cv,
+      value: dict.contact.downloadPdf,
+      href: "/Mohamed-Khaled-CV.pdf",
+      download: true,
+    },
+  ];
 
-export function ContactSection() {
   return (
-    <section id="contact" className="scroll-mt-20 border-t border-[var(--line)] py-14 sm:scroll-mt-24 sm:py-24">
+    <section
+      id="contact"
+      className="scroll-mt-20 border-t border-[var(--line)] py-14 sm:scroll-mt-24 sm:py-24"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-8">
         <SectionReveal delayMs={0}>
           <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:text-xs sm:tracking-[0.28em]">
-            Contact
+            {dict.contact.eyebrow}
           </p>
         </SectionReveal>
         <SectionReveal delayMs={120}>
           <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight sm:mt-4 sm:text-5xl">
-            Open to Senior Flutter and Mobile roles in KSA, GCC, Europe, and
-            remote.
+            {dict.contact.title}
           </h2>
         </SectionReveal>
         <SectionReveal delayMs={240}>

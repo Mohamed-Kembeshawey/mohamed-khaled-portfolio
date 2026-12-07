@@ -40,6 +40,15 @@ body {
   font-family: var(--font-manrope), system-ui, sans-serif;
 }
 
+html[lang="ar"] {
+  --font-display: var(--font-cairo);
+  --font-sans: var(--font-cairo);
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-cairo), system-ui, sans-serif;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

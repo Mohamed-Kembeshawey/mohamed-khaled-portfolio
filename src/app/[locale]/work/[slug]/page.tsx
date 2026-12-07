@@ -1,51 +1,62 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProject, projects } from "@/data/projects";
+import { getDictionary } from "@/i18n/get-dictionary";
+import { isLocale, locales } from "@/i18n/config";
 
 export function generateStaticParams() {
-  return projects.map((project) => ({ slug: project.slug }));
+  return locales.flatMap((locale) =>
+    projects.map((project) => ({ locale, slug: project.slug })),
+  );
 }
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) return {};
+  const dict = await getDictionary(locale);
   const project = getProject(slug);
+  const copy = dict.projects[slug];
   if (!project) return {};
   return {
-    title: project.title,
-    description: project.summary,
+    title: copy?.title ?? project.title,
+    description: copy?.summary ?? project.summary,
   };
 }
 
 export default async function WorkPage({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }) {
-  const { slug } = await params;
+  const { locale: raw, slug } = await params;
+  if (!isLocale(raw)) notFound();
+  const locale = raw;
+  const dict = await getDictionary(locale);
   const project = getProject(slug);
-  if (!project) notFound();
+  const copy = dict.projects[slug];
+  if (!project || !copy) notFound();
 
   return (
     <article className="pt-20 pb-14 sm:pt-24 sm:pb-24">
       <div className="mx-auto max-w-3xl px-4 sm:px-8">
         <Link
-          href="/#work"
+          href={`/${locale}/#work`}
           className="text-sm text-[var(--muted)] transition hover:text-[var(--sand)]"
         >
-          ← All work
+          {locale === "ar" ? "→" : "←"} {dict.caseStudy.back}
         </Link>
         <p className="mt-6 font-[family-name:var(--font-display)] text-[10px] font-semibold tracking-[0.22em] text-[var(--signal)] uppercase sm:mt-8 sm:text-xs sm:tracking-[0.28em]">
-          Case study
+          {dict.caseStudy.eyebrow}
         </p>
         <h1 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight sm:mt-4 sm:text-6xl">
-          {project.title}
+          {copy.title}
         </h1>
-        <p className="mt-3 text-[var(--sand)]">{project.subtitle}</p>
-        <p className="mt-2 text-sm text-[var(--muted)]">{project.period}</p>
+        <p className="mt-3 text-[var(--sand)]">{copy.subtitle}</p>
+        <p className="mt-2 text-sm text-[var(--muted)]">{copy.period}</p>
 
         <div className="mt-6 flex flex-wrap gap-2">
           {project.tags.map((tag) => (
@@ -59,27 +70,27 @@ export default async function WorkPage({
         </div>
 
         <p className="mt-10 text-lg leading-relaxed text-[var(--ink)]">
-          {project.summary}
+          {copy.summary}
         </p>
 
         <section className="mt-14">
           <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold">
-            Problem
+            {dict.caseStudy.problem}
           </h2>
           <p className="mt-4 leading-relaxed text-[var(--muted)]">
-            {project.problem}
+            {copy.problem}
           </p>
         </section>
 
         <section className="mt-12">
           <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold">
-            Approach
+            {dict.caseStudy.approach}
           </h2>
           <ul className="mt-4 space-y-3">
-            {project.approach.map((item) => (
+            {copy.approach.map((item) => (
               <li
                 key={item}
-                className="border-l-2 border-[var(--signal)] pl-4 leading-relaxed text-[var(--muted)]"
+                className="border-s-2 border-[var(--signal)] ps-4 leading-relaxed text-[var(--muted)]"
               >
                 {item}
               </li>
@@ -89,10 +100,10 @@ export default async function WorkPage({
 
         <section className="mt-12">
           <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold">
-            Outcome
+            {dict.caseStudy.outcome}
           </h2>
           <p className="mt-4 leading-relaxed text-[var(--muted)]">
-            {project.outcome}
+            {copy.outcome}
           </p>
         </section>
 
@@ -106,7 +117,7 @@ export default async function WorkPage({
                 rel="noreferrer"
                 className="rounded-full border border-[var(--sand)] px-5 py-2 text-sm text-[var(--sand)] transition hover:bg-[var(--sand)] hover:text-[var(--bg)]"
               >
-                {link.label}
+                {copy.linkLabels[link.href] ?? link.label}
               </a>
             ))}
           </section>
@@ -114,7 +125,7 @@ export default async function WorkPage({
 
         <div className="mt-16 rounded-2xl border border-[var(--line)] bg-[var(--bg-elevated)] p-6">
           <p className="text-sm text-[var(--muted)]">
-            Want the architecture walkthrough or a short Loom demo? Email{" "}
+            {dict.caseStudy.cta}{" "}
             <a
               href="mailto:mohamed.k.hussein@gmail.com"
               className="text-[var(--sand)] underline-offset-4 hover:underline"
