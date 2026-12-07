@@ -53,7 +53,7 @@ export default async function WorkPage({
         <p className="mt-6 font-[family-name:var(--font-display)] text-[10px] font-semibold ltr:tracking-[0.22em] text-[var(--signal)] ltr:uppercase sm:mt-8 sm:text-xs sm:ltr:tracking-[0.28em]">
           {dict.caseStudy.eyebrow}
         </p>
-        <h1 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-bold ltr:tracking-tight sm:mt-4 sm:text-6xl">
+        <h1 className="mt-3 font-[family-name:var(--font-display)] text-3xl leading-[1.25] font-bold ltr:tracking-tight sm:mt-4 sm:text-6xl">
           {copy.title}
         </h1>
         <p className="mt-3 text-[var(--sand)]">{copy.subtitle}</p>
@@ -70,28 +70,28 @@ export default async function WorkPage({
           ))}
         </div>
 
-        <p className="mt-10 text-lg leading-relaxed text-[var(--ink)]">
+        <p className="mt-10 text-lg leading-[1.75] text-[var(--ink)]">
           {copy.summary}
         </p>
 
         <section className="mt-14">
-          <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold">
+          <h2 className="font-[family-name:var(--font-display)] text-2xl leading-[1.35] font-semibold">
             {dict.caseStudy.problem}
           </h2>
-          <p className="mt-4 leading-relaxed text-[var(--muted)]">
+          <p className="mt-4 leading-[1.75] text-[var(--muted)]">
             {copy.problem}
           </p>
         </section>
 
         <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold">
+          <h2 className="font-[family-name:var(--font-display)] text-2xl leading-[1.35] font-semibold">
             {dict.caseStudy.approach}
           </h2>
           <ul className="mt-4 space-y-3">
             {copy.approach.map((item) => (
               <li
                 key={item}
-                className="border-s-2 border-[var(--signal)] ps-4 leading-relaxed text-[var(--muted)]"
+                className="border-s-2 border-[var(--signal)] ps-4 leading-[1.75] text-[var(--muted)]"
               >
                 {item}
               </li>
@@ -100,10 +100,10 @@ export default async function WorkPage({
         </section>
 
         <section className="mt-12">
-          <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold">
+          <h2 className="font-[family-name:var(--font-display)] text-2xl leading-[1.35] font-semibold">
             {dict.caseStudy.outcome}
           </h2>
-          <p className="mt-4 leading-relaxed text-[var(--muted)]">
+          <p className="mt-4 leading-[1.75] text-[var(--muted)]">
             {copy.outcome}
           </p>
         </section>

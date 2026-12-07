@@ -21,7 +21,7 @@ export function WorkSection({
           <p className="font-[family-name:var(--font-display)] text-[10px] font-semibold ltr:tracking-[0.22em] text-[var(--signal)] ltr:uppercase sm:text-xs sm:ltr:tracking-[0.28em]">
             {dict.work.eyebrow}
           </p>
-          <h2 className="mt-3 font-[family-name:var(--font-display)] text-2xl font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
+          <h2 className="mt-3 font-[family-name:var(--font-display)] text-2xl leading-[1.35] font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
             {dict.work.title}
           </h2>
         </div>
@@ -43,7 +43,7 @@ export function WorkSection({
                       <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold ltr:tracking-tight text-[var(--ink)] transition group-hover:text-[var(--sand)] sm:text-2xl">
                         {copy?.title ?? project.title}
                       </h3>
-                      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--muted)] sm:text-base">
+                      <p className="mt-2 max-w-2xl text-sm leading-[1.75] text-[var(--muted)] sm:text-base">
                         {copy?.summary ?? project.summary}
                       </p>
                       <div className="mt-3 flex flex-wrap gap-2 sm:mt-4">

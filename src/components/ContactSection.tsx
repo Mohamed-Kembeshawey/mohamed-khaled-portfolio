@@ -53,7 +53,7 @@ export function ContactSection({ dict }: { dict: Dictionary }) {
           </p>
         </SectionReveal>
         <SectionReveal delayMs={120}>
-          <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-2xl font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
+          <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-2xl leading-[1.35] font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
             {dict.contact.title}
           </h2>
         </SectionReveal>

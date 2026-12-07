@@ -68,7 +68,7 @@ export function Hero({
             </SectionReveal>
 
             <SectionReveal delayMs={120}>
-              <h1 className="mt-4 font-[family-name:var(--font-display)] text-4xl leading-[0.95] font-bold ltr:tracking-tight text-[var(--ink)] sm:mt-5 sm:text-7xl md:text-8xl">
+              <h1 className="mt-4 font-[family-name:var(--font-display)] text-4xl leading-[1.1] font-bold ltr:tracking-tight text-[var(--ink)] sm:mt-5 sm:text-7xl md:text-8xl">
                 {dict.hero.firstName}
                 <span className="block text-[var(--sand)]">
                   {dict.hero.lastName}
@@ -77,7 +77,7 @@ export function Hero({
             </SectionReveal>
 
             <SectionReveal delayMs={240}>
-              <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-[var(--muted)] sm:mt-8 sm:text-base sm:text-lg lg:mx-0">
+              <p className="mx-auto mt-5 max-w-xl text-sm leading-[1.75] text-[var(--muted)] sm:mt-8 sm:text-base sm:text-lg lg:mx-0">
                 {dict.hero.blurb}
               </p>
             </SectionReveal>

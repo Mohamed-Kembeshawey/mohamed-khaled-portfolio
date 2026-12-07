@@ -38,6 +38,18 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-manrope), system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] h3 {
+  line-height: 1.3;
+}
+
+html[lang="en"] p,
+html[lang="en"] li {
+  line-height: 1.75;
 }
 
 html[lang="ar"] {

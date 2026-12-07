@@ -15,17 +15,17 @@ export function AboutSection({ dict }: { dict: Dictionary }) {
             </p>
           </SectionReveal>
           <SectionReveal delayMs={120}>
-            <h2 className="mt-3 font-[family-name:var(--font-display)] text-2xl font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
+            <h2 className="mt-3 font-[family-name:var(--font-display)] text-2xl leading-[1.35] font-bold ltr:tracking-tight sm:mt-4 sm:text-5xl">
               {dict.about.title}
             </h2>
           </SectionReveal>
           <SectionReveal delayMs={240}>
-            <p className="mt-5 max-w-xl text-sm leading-relaxed text-[var(--muted)] sm:mt-6 sm:text-base">
+            <p className="mt-5 max-w-xl text-sm leading-[1.75] text-[var(--muted)] sm:mt-6 sm:text-base">
               {dict.about.p1}
             </p>
           </SectionReveal>
           <SectionReveal delayMs={360}>
-            <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--muted)] sm:text-base">
+            <p className="mt-4 max-w-xl text-sm leading-[1.75] text-[var(--muted)] sm:text-base">
               {dict.about.p2}
             </p>
           </SectionReveal>
