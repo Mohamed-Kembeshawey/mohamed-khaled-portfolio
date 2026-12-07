@@ -60,6 +60,16 @@ export const projects: Project[] = [
     ],
     outcome:
       "Modular Clean Architecture / MVVM codebases suitable for government and enterprise field use.",
+    links: [
+      {
+        label: "App Store (Tashjeer)",
+        href: "https://apps.apple.com/us/app/tashjeer/id6751226648",
+      },
+      {
+        label: "Google Play (Tashjeer)",
+        href: "https://play.google.com/store/apps/details?id=com.ncvc.tashjeer",
+      },
+    ],
   },
   {
     slug: "cop16",
@@ -79,6 +89,16 @@ export const projects: Project[] = [
     ],
     outcome:
       "Production conference app with secure auth, notifications, and a repeatable release pipeline.",
+    links: [
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/us/app/cop16-riyadh/id6717609196",
+      },
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=org.unccdcop16",
+      },
+    ],
   },
   {
     slug: "engz",
@@ -97,7 +117,17 @@ export const projects: Project[] = [
     ],
     outcome:
       "Shipped bilingual production marketplace features on Flutter with Clean Architecture and BLoC.",
-    links: [{ label: "Website", href: "https://engzserviceseg.com/" }],
+    links: [
+      { label: "Website", href: "https://engzserviceseg.com/" },
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/us/app/engz-services-rental-more/id6756385458",
+      },
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.engzserviceseg.app",
+      },
+    ],
   },
 ];
 

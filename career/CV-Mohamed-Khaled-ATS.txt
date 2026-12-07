@@ -29,32 +29,41 @@ Tec Solution Group, Riyadh, Saudi Arabia
 Dates: 2022 to Present
 
 Project: Wenak (formerly MAKANI) - Digital Addressing Platform
-Live on App Store and Google Play. Website: https://wenak.app
+Website: https://wenak.app
+App Store: https://apps.apple.com/us/app/wenak/id6812230791
+Google Play: https://play.google.com/store/apps/details?id=app.wenak.user
 - Built core mobile features for a multi-app digital addressing ecosystem: address registration, guest sharing, and approval-based delivery driver access.
 - Developed custom Esri ArcGIS point, polyline, and polygon layers for addresses, coverage zones, and delivery areas.
 - Implemented road snapping, road drawing, and road tracking for real-time route visualization and field data capture.
 - Supported production releases on the Apple App Store and Google Play Store.
 
 Project: COP16 Conference App - National Center for Vegetation Development
+App Store: https://apps.apple.com/us/app/cop16-riyadh/id6717609196
+Google Play: https://play.google.com/store/apps/details?id=org.unccdcop16
 - Architected a Flutter and BLoC conference app for session browsing, event registration, and FCM push notifications.
 - Integrated REST APIs with an ABP .NET backend and Firebase Authentication with role-based access.
 - Improved launch performance and configured Azure DevOps CI/CD pipelines for iOS and Android builds.
 
 Project: Tashjeer App - Government Vegetation Initiative Platform
+App Store: https://apps.apple.com/us/app/tashjeer/id6751226648
+Google Play: https://play.google.com/store/apps/details?id=com.ncvc.tashjeer
 - Built an offline-first government Flutter app with Hive for vegetation programs across multiple Saudi regions.
 - Integrated ArcGIS Maps SDK with custom polygon and point layers for vegetation zones and planting sites.
 - Added Firebase Analytics and Crashlytics; applied Clean Architecture and MVVM for a modular codebase.
 
 Project: MMS System - Enterprise Field Operations Platform
+Distribution: Internal enterprise release (not listed on public App Store or Google Play)
 - Developed a field operations mobile app for asset tracking and reporting across multiple operational sites.
 - Designed Cloud Firestore real-time sync with conflict-resolution strategies for concurrent multi-user updates.
 - Built report generation with export support and GraphQL APIs; delivered Esri map layers for field visualization.
 
 Project: Street View App - Custom Panoramic Navigation
+Distribution: Internal enterprise release (not listed on public App Store or Google Play)
 - Engineered a custom Flutter panorama navigation engine without a third-party SDK using equirectangular images and JSON scene graphs.
 - Implemented 360-degree touch gestures and dynamic scene loading; delivered the solution in 8 weeks.
 
 Project: Flight Checklist - Flutter Field Reporting Application
+Distribution: Internal enterprise release (not listed on public App Store or Google Play)
 - Built a cross-platform offline-first mission reporting app with photos, GPS, and GeoJSON map overlays using Hive.
 - Delivered admin tooling for users, sites, and reporting dashboards with PDF, Excel, and CSV export.
 - Supported bilingual English and Arabic UI with RTL layout.
@@ -65,6 +74,8 @@ Dates: 2020 to 2022
 
 Project: Engz - Car Care Services Application
 Website: https://engzserviceseg.com
+App Store: https://apps.apple.com/us/app/engz-services-rental-more/id6756385458
+Google Play: https://play.google.com/store/apps/details?id=com.engzserviceseg.app
 - Implemented roadside assistance end to end: booking UI, GPS pickup, Google Maps, trip creation, and real-time status via Socket.IO and FCM.
 - Built car rental and car wash modules with filters, GeoJSON coverage, scheduling, payments, and OTP authentication.
 - Owned Android and iOS release configuration and bilingual English and Arabic localization with Clean Architecture and BLoC.
