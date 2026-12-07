@@ -52,7 +52,7 @@ export const ar: Dictionary = {
   contact: {
     eyebrow: "تواصل",
     title:
-      "منفتح على أدوار مطوّر Flutter وجوال أول في السعودية والخليج وأوروبا وعن بُعد.",
+      "أبحث عن فرص كمهندس تطبيقات جوال أول (Flutter) في السعودية والخليج وأوروبا، أو عن بُعد.",
     email: "البريد الإلكتروني",
     linkedin: "LinkedIn",
     github: "GitHub",
