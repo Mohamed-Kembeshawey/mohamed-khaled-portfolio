@@ -81,6 +81,13 @@ html[lang="ar"] h3 {
   line-height: 1.45 !important;
 }
 
+/* Keep the hero name stacked tightly in both locales */
+.hero-name,
+html[lang="ar"] h1.hero-name,
+html[lang="en"] h1.hero-name {
+  line-height: 0.92 !important;
+}
+
 html[lang="ar"] p,
 html[lang="ar"] li {
   line-height: 1.85 !important;
