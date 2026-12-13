@@ -10,7 +10,7 @@ Portfolio: https://mohamed-khaled-flutter.vercel.app
 Open to: Riyadh, GCC, Europe, and remote roles
 
 PROFESSIONAL SUMMARY
-Senior Mobile Engineer with 6+ years building and shipping production Flutter apps for government, enterprise, and consumer products. Expertise in Clean Architecture, BLoC, offline-first design, GIS and mapping (ArcGIS, Google Maps), REST and GraphQL APIs, Firebase, and full release ownership across CI/CD, App Store, and Google Play.
+Senior Mobile Engineer with 6+ years shipping production Flutter apps for public-sector, enterprise, and consumer products. Focused on Clean Architecture, BLoC, offline-first design, GIS and mapping (ArcGIS, Google Maps), REST and GraphQL, Firebase, and full release ownership from CI/CD through the App Store and Google Play.
 
 TECHNICAL SKILLS
 Mobile: Flutter, Dart, Android, iOS, native Android and iOS integration, release management
