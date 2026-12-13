@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Cairo, Manrope, Syne } from "next/font/google";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -94,6 +95,7 @@ export default async function LocaleLayout({
         <SiteHeader locale={locale} dict={dict} />
         <main className="relative z-0 flex-1">{children}</main>
         <SiteFooter dict={dict} />
+        <Analytics />
       </body>
     </html>
   );
